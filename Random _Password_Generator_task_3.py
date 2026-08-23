@@ -9,9 +9,12 @@ def password():
 
     length = int(input("Enter password length: "))
 
-    for i in range(length):
-        result += random.choice(characters)
+    if length < 4:
+        print("Password length must be at least 4.")
+    else:
+        for i in range(length):
+            result += random.choice(characters)
 
-    print("Your password is:", result)
+        print("Your password is:", result)
 
 password()
